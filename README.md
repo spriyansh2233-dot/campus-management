@@ -1,4 +1,4 @@
-# CampusResolve — LNCT × HCL Mini Hackathon PS1
+# CampusResolve 
 
 Educational backend starter for **Smart Campus Complaint & Issue Management System**.
 
@@ -113,5 +113,4 @@ Ticket codes are derived from unique MySQL IDs; statuses follow PENDING -> IN_PR
 HTTPS and avoid saving passwords in browser storage. Use a more robust authentication scheme
 before public deployment. No production hardening is implied.
 
-## Viva preparation
-See `docs/VIVA_QA.md` (37 questions grouped by team member).
+
