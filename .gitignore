@@ -1,0 +1,16 @@
+# Java / Maven
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+# Frontend
+node_modules/
+dist/
+# Never commit credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+.DS_Store
