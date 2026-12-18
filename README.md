@@ -1,24 +1,4 @@
 # CampusResolve 
-
-Educational backend starter for **Smart Campus Complaint & Issue Management System**.
-
-**Milestone 1** covers Java 21 startup, the MySQL connection, JPA mappings and
-the public health endpoint. Start with the [architecture and five-member plan](docs/ARCHITECTURE.md),
-then follow the [milestone 1 tests](docs/API_TESTING.md#milestone-1-smoke-test)
-and use the [team viva guide](docs/TEAM_VIVA.md) to prepare the walkthrough.
-
-**Milestone 2** covers registration, stateless HTTP Basic and backend role checks.
-Run the [authentication and roles folder](docs/API_TESTING.md#milestone-2-authentication-and-roles)
-in Postman after configuring your local demo admin.
-
-**Milestone 3** covers student submission and tracking. Run the [two-student Postman demo](docs/API_TESTING.md#milestone-3-student-complaints)
-and compare the results with MySQL. See [team responsibilities](docs/TEAM_CONTRIBUTIONS.md)
-and the [verification log](docs/IMPLEMENTATION_LOG.md).
-
-**Milestone 4** covers staff assignment, status changes and admin reporting.
-Run the [admin demo and SQL checks](docs/API_TESTING.md#milestone-4-admin-workflow)
-with a locally seeded admin. See the [Member 4 walkthrough](docs/TEAM_VIVA.md#member-4-admin-workflow-and-reporting).
-
 ## Current scope
 
 Backend includes student registration, role-based HTTP Basic authentication, complaint creation,
